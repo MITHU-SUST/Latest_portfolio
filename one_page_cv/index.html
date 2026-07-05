@@ -4,141 +4,51 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mithu Sarkar - Resume</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="styles.css">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <title>Mithu Sarkar - CV</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: #f8fafc;
+            display: grid;
+            place-items: center;
+            min-height: 100vh;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(10px);
+            padding: 2rem 2.5rem;
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 0.8rem 1.4rem;
+            background: #38bdf8;
+            color: #082f49;
+            text-decoration: none;
+            font-weight: 700;
+            border-radius: 999px;
+        }
+    </style>
 </head>
 
 <body>
-
-    <div class="container">
-        <!-- Header -->
-        <header class="header">
-            <h1>MITHU SARKAR</h1>
-            <div class="contact-info">
-                <span>(555) 123-4567</span> |
-                <span>mithu.sarkar@email.com</span> |
-                <span>linkedin.com/in/johndoe</span> |
-                <span>New York, NY</span>
-            </div>
-        </header>
-
-        <!-- Professional Summary -->
-        <section class="section">
-            <h2 class="section-title">PROFESSIONAL SUMMARY</h2>
-            <p>Results-driven professional with 5+ years of experience in web development and project management. Proven
-                track record of delivering high-quality solutions and leading cross-functional teams to achieve business
-                objectives.</p>
-        </section>
-
-        <!-- Projects -->
-        <section class="section">
-            <h2 class="section-title">PROJECTS</h2>
-
-            <div class="job">
-                <div class="job-header">
-                    <h3>Smart Quiz Management System</h3>
-                    <span class="date">2025</span>
-                </div>
-                <p class="company">Technologies: HTML, CSS, JavaScript, Node.js, Express.js, MySQL</p>
-                <ul class="job-details">
-                    <li>Developed a role-based online quiz and examination management system</li>
-                    <li>Implemented question bank management, exam creation, automatic scoring, and result analytics
-                    </li>
-                    <li>Followed MVC architecture with RESTful APIs for scalability and maintainability</li>
-                </ul>
-            </div>
-
-            <div class="job">
-                <div class="job-header">
-                    <h3>Highway Racer</h3>
-                    <span class="date">2024</span>
-                </div>
-                <p class="company">Technologies: Java, Swing, OOP, File I/O</p>
-                <ul class="job-details">
-                    <li>Created a 2D highway racing game with player controls and collision detection</li>
-                    <li>Added enemy spawning and high-score persistence using Java File I/O</li>
-                    <li>Applied object-oriented programming principles throughout the project</li>
-                </ul>
-            </div>
-
-            <div class="job">
-                <div class="job-header">
-                    <h3>Hall Complaint Management System</h3>
-                    <span class="date">2024</span>
-                </div>
-                <p class="company">Technologies: HTML, CSS, JavaScript, Node.js, Express.js, MySQL</p>
-                <ul class="job-details">
-                    <li>Developed a role-based complaint management system for students and administrators</li>
-                    <li>Implemented secure authentication, complaint tracking, and an admin dashboard</li>
-                    <li>Designed RESTful APIs with a modular frontend-backend architecture</li>
-                </ul>
-            </div>
-        </section>
-
-        <!-- Education -->
-        <section class="section">
-            <h2 class="section-title">EDUCATION</h2>
-            <div class="education-item">
-                <div class="edu-header">
-                    <h3>Bachelor of Science in Computer Science</h3>
-                    <span class="date">2018</span>
-                </div>
-                <p class="company">University of New York, New York, NY</p>
-            </div>
-            <div class="education-item">
-                <div class="edu-header">
-                    <h3>Bachelor of Science in Computer Science</h3>
-                    <span class="date">2018</span>
-                </div>
-                <p class="company">University of New York, New York, NY</p>
-            </div>
-        </section>
-
-        <!-- Skills -->
-        <section class="section">
-            <h2 class="section-title">SKILLS</h2>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <strong>Languages:</strong> HTML5, CSS3, JavaScript, Python
-                </div>
-                <div class="skill-category">
-                    <strong>Frameworks:</strong> React, Vue.js, Node.js
-                </div>
-                <div class="skill-category">
-                    <strong>Tools:</strong> Git, VS Code, Webpack, REST APIs
-                </div>
-                <div class="skill-category">
-                    <strong>Other:</strong> Responsive Design, UX/UI, Agile Methodology
-                </div>
-            </div>
-        </section>
-
-        <!-- Certifications -->
-        <section class="section">
-            <h2 class="section-title">CERTIFICATIONS</h2>
-            <ul class="certifications">
-                <li>Professional Web Developer Certificate - Coursera, 2020</li>
-                <li>Advanced JavaScript Specialization - Udemy, 2019</li>
-            </ul>
-        </section>
+    <div class="card">
+        <h1>Download My CV</h1>
+        <p>Click below to open and download my PDF CV.</p>
+        <a href="Mithu_Portfolio.pdf" download="Mithu_Sarkar_CV.pdf" class="btn">Download CV</a>
     </div>
 
     <script>
-        // Auto-download CV as PDF when page loads
         window.addEventListener('load', function () {
             setTimeout(function () {
-                const element = document.querySelector('.container');
-                const opt = {
-                    margin: 5,
-                    filename: 'Mithu_Sarkar_Resume.pdf',
-                    image: { type: 'jpeg', quality: 0.98 },
-                    html2canvas: { scale: 2 },
-                    jsPDF: { orientation: 'portrait', unit: 'mm', format: 'a4' }
-                };
-
-                html2pdf().set(opt).from(element).save();
+                window.location.href = 'Mithu_Portfolio.pdf';
             }, 500);
         });
     </script>
